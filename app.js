@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:5000/api';
+const API_URL = window.location.hostname === 'localhost' ? 'http://localhost:5000/api' : 'https://your-production-backend.com/api';
 let activities = JSON.parse(localStorage.getItem('temp_activities')) || [];
 let token = localStorage.getItem('token');
 let user = JSON.parse(localStorage.getItem('user'));
